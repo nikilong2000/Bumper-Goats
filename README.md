@@ -11,7 +11,6 @@ A 1v1 physics fighting game built in Unity 6, with an AI opponent trained throug
 [![Unity 6](https://img.shields.io/badge/Unity-6000.0-black?logo=unity)](https://unity.com/releases/unity-6)
 [![ML-Agents 4.0.0](https://img.shields.io/badge/ML--Agents-4.0.0-blue)](https://github.com/Unity-Technologies/ml-agents)
 ![Reinforcement learning: PPO with self-play](https://img.shields.io/badge/RL-PPO%20%2B%20self--play-orange)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 [Play](#-play-it) · [Controls](#-controls) · [How the AI works](#-how-the-ai-works) · [Train your own goat](#-train-your-own-goat) · [Contribute](#-contributing-and-feedback)
 
@@ -156,8 +155,6 @@ Found a bug, have an idea, or trained a goat that beats ours? [Open an issue](ht
 
 If Bumper Goats made you smile, **give it a ⭐** so more people can find it.
 
-## 📝 License and credits
-
-Bumper Goats is released under the MIT License. Third-party assets in this repository remain under their own licenses.
+## 🙏 Credits
 
 Built with [Unity ML-Agents](https://github.com/Unity-Technologies/ml-agents), and with art from the *Quirky Series Ultimate*, *Handpainted Grass and Ground Textures* and *Hits Effects FREE* asset packs.
